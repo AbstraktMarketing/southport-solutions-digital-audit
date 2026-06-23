@@ -355,9 +355,9 @@ table tr.highlight td { background: #FFF3F3; font-weight: 600; color: var(--maro
       <h3>Audit Summary</h3>
       <div style="display:grid;grid-template-columns:repeat(3,1fr);gap:0.5rem">
 
-        <div style="border-top:3px solid #D4920A;border-radius:0 0 6px 6px;background:var(--light-gray);padding:0.6rem 0.65rem">
+        <div style="border-top:3px solid #1B7A3D;border-radius:0 0 6px 6px;background:var(--light-gray);padding:0.6rem 0.65rem">
           <div style="font-size:0.6rem;font-weight:700;letter-spacing:0.09em;text-transform:uppercase;color:var(--muted);margin-bottom:0.2rem">Site Health</div>
-          <div style="font-size:1.15rem;font-weight:900;color:#D4920A;line-height:1">70%</div>
+          <div style="font-size:1.15rem;font-weight:900;color:#1B7A3D;line-height:1">86%</div>
           <div style="font-size:0.6rem;color:var(--muted);margin-top:0.1rem">Est.</div>
         </div>
 
@@ -387,8 +387,8 @@ table tr.highlight td { background: #FFF3F3; font-weight: 600; color: var(--maro
 
         <div style="border-top:3px solid #D4920A;border-radius:0 0 6px 6px;background:var(--light-gray);padding:0.6rem 0.65rem">
           <div style="font-size:0.6rem;font-weight:700;letter-spacing:0.09em;text-transform:uppercase;color:var(--muted);margin-bottom:0.2rem">AI Visibility</div>
-          <div style="font-size:1.15rem;font-weight:900;color:#D4920A;line-height:1">68<span style="font-size:0.7rem;font-weight:600;color:var(--muted)">/100</span></div>
-          <div style="font-size:0.6rem;color:#D4920A;font-weight:600;margin-top:0.1rem">MEDIUM</div>
+          <div style="font-size:1.15rem;font-weight:900;color:#D4920A;line-height:1">78<span style="font-size:0.7rem;font-weight:600;color:var(--muted)">/100</span></div>
+          <div style="font-size:0.6rem;color:#D4920A;font-weight:600;margin-top:0.1rem">GOOD</div>
         </div>
 
       </div>
@@ -569,15 +569,15 @@ table tr.highlight td { background: #FFF3F3; font-weight: 600; color: var(--maro
         <!-- Gauge: circumference = 327. dashoffset = round(327 * (1 - HEALTH_SCORE/100)). e.g. score 35 -> 213. -->
         <svg viewBox="0 0 120 120" style="transform:rotate(-90deg)">
           <circle cx="60" cy="60" r="52" fill="none" stroke="#E5E0DB" stroke-width="10"/>
-          <circle cx="60" cy="60" r="52" fill="none" stroke="#C41E1E" stroke-width="10"
+          <circle cx="60" cy="60" r="52" fill="none" stroke="#D4920A" stroke-width="10"
                   stroke-dasharray="327" stroke-dashoffset="203" stroke-linecap="round"/>
         </svg>
         <div style="position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center">
-          <div style="font-size:3rem;font-weight:900;color:var(--red);line-height:1">38</div>
+          <div style="font-size:3rem;font-weight:900;color:var(--red);line-height:1">46</div>
           <div style="font-size:0.75rem;color:var(--muted);font-weight:600">out of 100</div>
         </div>
       </div>
-      <div style="font-size:1.1rem;font-weight:800;color:var(--red)">CRITICAL — MAJOR GAPS</div>
+      <div style="font-size:1.1rem;font-weight:800;color:var(--red)">NEEDS WORK</div>
             <div style="font-size:0.75rem;color:var(--muted);margin-top:0.25rem">
         Technically reachable. Commercially invisible.<br>No Nashville IT buyer searching for services will find it.
       </div>
@@ -590,22 +590,22 @@ table tr.highlight td { background: #FFF3F3; font-weight: 600; color: var(--maro
         <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:0.5rem">
           <div>
             <div style="font-size:0.72rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--muted)">Site Health</div>
-            <div style="font-size:0.82rem;color:var(--text);margin-top:0.15rem">70% site health — 9 errors, 61 warnings; SSL cert name mismatch is the critical blocker</div>
+            <div style="font-size:0.82rem;color:var(--text);margin-top:0.15rem">86% site health — 3 errors, 54 warnings; SSL cert and HTTP redirect resolved; meta descriptions and H1s still missing</div>
           </div>
-          <div style="font-size:1.6rem;font-weight:800;color:var(--amber)">70<span style="font-size:0.8rem;color:var(--muted)">/100 <em style="font-size:0.65rem">Est.</em></span></div>
+          <div style="font-size:1.6rem;font-weight:800;color:var(--green)">86<span style="font-size:0.8rem;color:var(--muted)">/100 <em style="font-size:0.65rem">Est.</em></span></div>
         </div>
-        <div class="progress-bar"><div class="fill" style="width:70%;background:var(--amber)"></div></div>
+        <div class="progress-bar"><div class="fill" style="width:86%;background:var(--green)"></div></div>
       </div>
 
       <div class="card" style="padding:1rem 1.25rem">
         <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:0.5rem">
           <div>
             <div style="font-size:0.72rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--muted)">Site Speed</div>
-            <div style="font-size:0.82rem;color:var(--text);margin-top:0.15rem">Pages load 0.4–0.8s (Est. B grade); speed is not the primary concern here</div>
+            <div style="font-size:0.82rem;color:var(--text);margin-top:0.15rem">GTmetrix A grade · 97% Performance · 94% Structure · LCP 1.0s · 0ms TBT · Fully loaded 1.1s</div>
           </div>
-          <div style="font-size:1.6rem;font-weight:800;color:var(--amber)">72<span style="font-size:0.8rem;color:var(--muted)">/100 <em style="font-size:0.65rem">Est.</em></span></div>
+          <div style="font-size:1.6rem;font-weight:800;color:var(--green)">92<span style="font-size:0.8rem;color:var(--muted)">/100 <em style="font-size:0.65rem">Est.</em></span></div>
         </div>
-        <div class="progress-bar"><div class="fill" style="width:72%;background:var(--amber)"></div></div>
+        <div class="progress-bar"><div class="fill" style="width:92%;background:var(--green)"></div></div>
       </div>
 
       <div class="card" style="padding:1rem 1.25rem">
@@ -656,22 +656,22 @@ table tr.highlight td { background: #FFF3F3; font-weight: 600; color: var(--maro
         <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:0.5rem">
           <div>
             <div style="font-size:0.72rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--muted)">Security &amp; Technical</div>
-            <div style="font-size:0.82rem;color:var(--text);margin-top:0.15rem">SSL cert registered to wrong domain; no HTTP→HTTPS redirect; robots.txt and sitemap return 404</div>
+            <div style="font-size:0.82rem;color:var(--text);margin-top:0.15rem">SSL and HTTP redirect now resolved; 2 broken pages (4xx) and 9 missing meta descriptions remain</div>
           </div>
           <div style="font-size:1.6rem;font-weight:800;color:var(--amber)">45<span style="font-size:0.8rem;color:var(--muted)">/100</span></div>
         </div>
-        <div class="progress-bar"><div class="fill" style="width:45%;background:var(--amber)"></div></div>
+        <div class="progress-bar"><div class="fill" style="width:65%;background:var(--amber)"></div></div>
       </div>
 
       <div class="card" style="padding:1rem 1.25rem">
         <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:0.5rem">
           <div>
             <div style="font-size:0.72rem;font-weight:700;letter-spacing:0.08em;text-transform:uppercase;color:var(--muted)">AI Search Readiness</div>
-            <div style="font-size:0.82rem;color:var(--text);margin-top:0.15rem">84% technical AI crawlability — all major bots can access the site; llms.txt missing</div>
+            <div style="font-size:0.82rem;color:var(--text);margin-top:0.15rem">96% AI Search Health — all major bots crawlable; anchor text and llms.txt gaps remain</div>
           </div>
-          <div style="font-size:1.6rem;font-weight:800;color:var(--amber)">68<span style="font-size:0.8rem;color:var(--muted)">/100</span></div>
+          <div style="font-size:1.6rem;font-weight:800;color:var(--amber)">78<span style="font-size:0.8rem;color:var(--muted)">/100</span></div>
         </div>
-        <div class="progress-bar"><div class="fill" style="width:68%;background:var(--amber)"></div></div>
+        <div class="progress-bar"><div class="fill" style="width:78%;background:var(--green)"></div></div>
       </div>
 
     </div>
@@ -708,47 +708,47 @@ table tr.highlight td { background: #FFF3F3; font-weight: 600; color: var(--maro
     </div>
     <div class="card">
       <div class="card-label"><span class="dot amber"></span> Pages in Sitemap</div>
-      <div class="big-stat warning">21</div>
-      <div class="stat-sub">21 pages crawled; only 2 core service pages mapped</div>
+      <div class="big-stat warning">23</div>
+      <div class="stat-sub">23 pages crawled; only 2 core service pages mapped</div>
     </div>
     <div class="card">
-      <div class="card-label"><span class="dot amber"></span> GTmetrix Grade</div>
-      <div class="big-stat warning">B (Est.)</div>
-      <div class="stat-sub">Est. B grade — pages load 0.4–0.8s; no heavy JS rendering</div>
+      <div class="card-label"><span class="dot green"></span> GTmetrix Grade</div>
+      <div class="big-stat success">A</div>
+      <div class="stat-sub">GTmetrix A grade · 97% Performance · 94% Structure · LCP 1.0s · TBT 0ms · Fully Loaded 1.1s</div>
     </div>
     <div class="card">
       <div class="card-label"><span class="dot green"></span> Security</div>
-      <div class="big-stat warning" style="font-size:2rem">ISSUES</div>
-      <div class="stat-sub">SSL cert name mismatch; robots.txt + sitemap return 404</div>
+      <div class="big-stat success" style="font-size:2rem">HTTPS</div>
+      <div class="stat-sub">SSL and HTTP&rarr;HTTPS redirect resolved &mdash; 2 broken pages and 9 missing meta descriptions are the remaining items</div>
     </div>
   </div>
 
   <div class="card-grid cols-2">
     <div class="card">
-            <div class="card-label"><span class="dot red"></span> Top Issues &nbsp;<span class="badge red">9 errors</span>&nbsp;<span class="badge amber">61 warnings</span></div>
-      <div class="issue-item"><div class="issue-icon error">!</div><div><strong>SSL certificate registered to incorrect domain</strong> &mdash; browser security warnings fire on www.southportsolutions.com; especially damaging for a company selling cybersecurity services</div></div>
-      <div class="issue-item"><div class="issue-icon error">!</div><div><strong>No canonical redirect from HTTP homepage</strong> &mdash; HTTP and HTTPS versions coexist without resolution, fragmenting link equity</div></div>
-      <div class="issue-item"><div class="issue-icon error">!</div><div><strong>4xx errors on 4 pages</strong> &mdash; broken pages delivering dead ends to visitors and search crawlers</div></div>
-      <div class="issue-item"><div class="issue-icon error">!</div><div><strong>www subdomain resolves to hosting panel</strong> &mdash; visitors typing www.southportsolutions.com see the Nexcess control panel, not the company website</div></div>
-      <div class="issue-item"><div class="issue-icon warn">!</div><div><strong>robots.txt + sitemap.xml return 404</strong> &mdash; Google cannot find the site&rsquo;s content roadmap; crawl efficiency is critically low</div></div>
-      <div class="issue-item"><div class="issue-icon warn">!</div><div><strong>4 pages missing H1 tags</strong> &mdash; search engines cannot identify the primary topic of key pages</div></div>
+            <div class="card-label"><span class="dot amber"></span> Top Issues &nbsp;<span class="badge red">3 errors</span>&nbsp;<span class="badge amber">54 warnings</span></div>
+      <div style="margin-bottom:0.75rem;padding:0.5rem 0.75rem;background:var(--green-light);border-radius:6px;font-size:0.78rem;color:var(--green)"><strong>&#10003; Resolved since initial audit:</strong> SSL certificate mismatch &middot; HTTP&rarr;HTTPS redirect &middot; robots.txt &middot; sitemap.xml &middot; www subdomain redirect</div>
+      <div class="issue-item"><div class="issue-icon error">!</div><div><strong>4xx errors on 2 pages</strong> &mdash; broken pages still delivering dead ends to visitors and crawlers</div></div>
+      <div class="issue-item"><div class="issue-icon warn">!</div><div><strong>Missing meta descriptions on 9 pages</strong> &mdash; Google writes its own snippets; missed opportunity to control click-through messaging</div></div>
+      <div class="issue-item"><div class="issue-icon warn">!</div><div><strong>3 pages missing H1 tags</strong> &mdash; search engines cannot identify the primary topic of these pages</div></div>
+      <div class="issue-item"><div class="issue-icon warn">!</div><div><strong>Links with non-descriptive anchor text on 4 pages</strong> &mdash; AI Search flag; weakens contextual signal for AI answer engines</div></div>
+      <div class="issue-item"><div class="issue-icon warn">!</div><div><strong>Links with no anchor text on 5 pages</strong> &mdash; AI Search flag; both crawlers and users receive no context for these links</div></div>
       <div class="issue-item"><div class="issue-icon warn">!</div><div><strong>llms.txt not found</strong> &mdash; AI search engines receive no structured guidance about southportsolutions.com</div></div>
     </div>
     <div class="card">
             <div class="card-label"><span class="dot amber"></span> Semrush Site Health &mdash; Detail</div>
-      <p style="font-size:0.85rem;color:var(--text);margin-bottom:1rem">The site audit found <strong>9 errors</strong> and <strong>61 warnings</strong> across southportsolutions.com. The most critical is structural: the SSL certificate is registered to a different domain name &mdash; creating a browser trust warning on the www version of the site. For a company actively selling cybersecurity services, this is a credibility-first problem that prospects will notice before they read a single word of copy.</p>
+      <p style="font-size:0.85rem;color:var(--text);margin-bottom:1rem">Southport Solutions resolved the critical SSL certificate mismatch and HTTP redirect issues between audit runs, lifting site health from 70% to <strong>86%</strong>. Three errors and 54 warnings remain &mdash; anchored by 2 broken pages, 9 pages missing meta descriptions, and thin AI anchor text coverage. The core SEO gap is architectural, not technical: no service page structure, no keyword targeting, no local content.</p>
 
       <div style="display:grid;grid-template-columns:1fr 1fr;gap:0.5rem;margin-top:0.5rem">
         <div style="background:var(--red-light);border-radius:6px;padding:0.65rem 0.75rem">
-          <div style="font-size:1.5rem;font-weight:800;color:var(--red)">9</div>
+          <div style="font-size:1.5rem;font-weight:800;color:var(--red)">3</div>
           <div style="font-size:0.7rem;color:var(--muted)">Site Errors</div>
         </div>
         <div style="background:var(--red-light);border-radius:6px;padding:0.65rem 0.75rem">
-          <div style="font-size:1.5rem;font-weight:800;color:var(--red)">4</div>
+          <div style="font-size:1.5rem;font-weight:800;color:var(--red)">2</div>
           <div style="font-size:0.7rem;color:var(--muted)">Broken Pages (4xx)</div>
         </div>
         <div style="background:var(--amber-light);border-radius:6px;padding:0.65rem 0.75rem">
-          <div style="font-size:1.5rem;font-weight:800;color:var(--amber)">61</div>
+          <div style="font-size:1.5rem;font-weight:800;color:var(--amber)">54</div>
           <div style="font-size:0.7rem;color:var(--muted)">Warnings</div>
         </div>
         <div style="background:var(--amber-light);border-radius:6px;padding:0.65rem 0.75rem">
@@ -756,11 +756,11 @@ table tr.highlight td { background: #FFF3F3; font-weight: 600; color: var(--maro
           <div style="font-size:0.7rem;color:var(--muted)">Broken Internal Links</div>
         </div>
         <div style="background:var(--amber-light);border-radius:6px;padding:0.65rem 0.75rem">
-          <div style="font-size:1.5rem;font-weight:800;color:var(--amber)">21</div>
-          <div style="font-size:0.7rem;color:var(--muted)">Pages Crawled (of 1,000 budget)</div>
+          <div style="font-size:1.5rem;font-weight:800;color:var(--amber)">23</div>
+          <div style="font-size:0.7rem;color:var(--muted)">Pages Crawled (of 10,000 budget)</div>
         </div>
         <div style="background:var(--green-light);border-radius:6px;padding:0.65rem 0.75rem">
-          <div style="font-size:1.5rem;font-weight:800;color:var(--green)">84%</div>
+          <div style="font-size:1.5rem;font-weight:800;color:var(--green)">96%</div>
           <div style="font-size:0.7rem;color:var(--muted)">AI Crawl Health (Semrush)</div>
         </div>
       </div>
@@ -1137,7 +1137,7 @@ table tr.highlight td { background: #FFF3F3; font-weight: 600; color: var(--maro
           <li>llms.txt deployed so AI engines accurately represent Southport&rsquo;s services</li>
           <li>301 redirects from all existing URLs to preserve link equity</li>
         </ul>
-        <div class="callout">The SSL fix and www redirect are day-one priorities &mdash; an IT security company cannot afford a browser trust warning on its own website.</div>
+        <div class="callout">Southport already resolved the SSL and www redirect issues ahead of this report &mdash; the rebuild now focuses on what no quick technical fix can address: service architecture, keyword targeting, and local content.</div>
       </div>
     </div>
 
